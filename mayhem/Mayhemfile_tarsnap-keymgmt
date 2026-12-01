@@ -1,0 +1,10 @@
+project: savantenvs/tarsnap
+target: tarsnap-keymgmt
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tarsnap-keymgmt/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/tarsnap-keymgmt-mayhem --print-key-permissions @@
+    timeout: 10

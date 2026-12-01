@@ -1,0 +1,4 @@
+# Per-Dockerfile ignore for `docker build -f mayhem/Dockerfile .` (keeps .git; drops local build output).
+build/
+*.o
+*.a

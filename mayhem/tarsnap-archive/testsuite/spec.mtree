@@ -1,0 +1,7 @@
+#mtree
+/set type=file uid=0 gid=0 mode=0644
+. type=dir mode=0755
+./a type=file size=0 time=1700000000.0
+d\040x type=dir
+..
+./lnk type=link link=a

@@ -1,0 +1,10 @@
+project: savantenvs/tarsnap
+target: tarsnap-archive
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tarsnap-archive/testsuite
+
+cmds:
+  - cmd: /mayhem/build/fuzz/tarsnap-mayhem archive @@
+    timeout: 10
